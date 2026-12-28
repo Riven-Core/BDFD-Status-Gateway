@@ -14,7 +14,6 @@ const bots = {
   riven: {
     name: "Riven",
     botId: "1496299101019701368",
-    channelId: "1587105715464708217",
     secret: process.env.RIVEN_SECRET,
     webhook: process.env.RIVEN_WEBHOOK,
     lastHeartbeat: null,
@@ -23,7 +22,6 @@ const bots = {
   friend: {
     name: "Friend bot",
     botId: "1565463046124601525",
-    channelId: "1587099899919339690",
     secret: process.env.FRIEND_SECRET,
     webhook: process.env.FRIEND_WEBHOOK,
     lastHeartbeat: null,
@@ -46,7 +44,6 @@ async function notify(bot, status) {
 
   const online = status === "online";
   const payload = {
-    content: `<@&0>`.replace("<@&0>", ""),
     embeds: [{
       title: `${bot.name} is ${status}`,
       description: online
