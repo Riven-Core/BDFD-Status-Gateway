@@ -7,8 +7,8 @@ const app = express();
 app.use(express.json({ limit: "16kb" }));
 
 const PORT = Number(process.env.PORT) || 3000;
-const HEARTBEAT_TIMEOUT_MS = Number(process.env.HEARTBEAT_TIMEOUT_MS) || 90_000;
-const CHECK_INTERVAL_MS = 10_000;
+const HEARTBEAT_TIMEOUT_MS = Number(process.env.HEARTBEAT_TIMEOUT_MS) || 5_000;
+const CHECK_INTERVAL_MS = 1_000;
 
 const bots = {
   riven: {
